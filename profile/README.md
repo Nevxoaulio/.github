@@ -11,5 +11,5 @@
 
 ### Connect With Us
 * **Website:** [nevxoaulio.com](https://nevxoaulio.com)
-* **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/nevxoaulio/)
+* **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/hari-om-mali/)
 * **Contact:** info@nevxoaulio.com
